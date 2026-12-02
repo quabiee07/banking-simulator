@@ -1,0 +1,40 @@
+/* Campus Bank ATM Simulator styles */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f9;
+}
+
+.login-root { -fx-background-color: linear-gradient(to bottom, #0f3d63, #1b5e8f); }
+.login-root .label { -fx-text-fill: white; }
+.login-root .hyperlink { -fx-text-fill: #cfe6ff; }
+
+.title { -fx-font-size: 28px; -fx-font-weight: bold; }
+.subtitle { -fx-font-size: 12px; -fx-opacity: 0.8; }
+
+.header { -fx-background-color: #0f3d63; }
+.header .label { -fx-text-fill: white; }
+.customer-name { -fx-font-size: 18px; -fx-font-weight: bold; }
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 16 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+.balance { -fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #0f3d63; }
+.section-title { -fx-font-size: 14px; -fx-font-weight: bold; }
+
+.button.primary {
+    -fx-background-color: #1b7f4c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.button.primary:hover { -fx-background-color: #156a3f; }
+
+.status-processing { -fx-text-fill: #b26a00; -fx-font-weight: bold; }
+.status-success    { -fx-text-fill: #1b7f4c; -fx-font-weight: bold; }
+.status-failed     { -fx-text-fill: #c62828; -fx-font-weight: bold; }
+.login-root .status-processing { -fx-text-fill: #ffd27a; }
+.login-root .status-success    { -fx-text-fill: #9ff0c3; }
+.login-root .status-failed     { -fx-text-fill: #ffb4b4; }
